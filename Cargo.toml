@@ -1,0 +1,27 @@
+[package]
+name = "ballista_monty"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+ballista-core = { version = "56", default-features = false }
+datafusion = { version = "56" }
+datafusion-proto = { version = "56" }
+chrono = { version = "0.4", default-features = false }
+log = "0.4"
+tokio = { version = "1", features = ["full"] }
+
+# `monty_types::unstable` has no compatibility guarantee, so versions are exact
+monty = "=1.7.0"
+monty-types = "=1.7.0"
+stacker = "0.1"
+
+prost = { version = "0.14" }
+async-trait = "0.1.89"
+
+[dev-dependencies]
+ballista = "56"
+ballista-executor = { version = "56", default-features = false }
+ballista-scheduler = { version = "56", default-features = false }
+env_logger = "0.11"
