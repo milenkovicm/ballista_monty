@@ -5,7 +5,8 @@ Make [Datafusion Ballista](https://github.com/apache/datafusion-ballista) suppor
 Functions are shipped to executors as source code, and run in an interpreter which gives them no access to files, network or environment of the executor. CPython is not needed.
 
 > [!WARNING]
-> This is a vibe-coded solution built as a proof of concept. It has not been fully reviewed, so use it with caution.>
+> This is a vibe-coded solution built as a proof of concept. It has not been fully reviewed, so use it with caution.
+>
 
 ## Why Monty
 
