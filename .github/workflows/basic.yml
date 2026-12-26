@@ -2,12 +2,12 @@ name: Default Features
 
 on:
   push:
-    branches: [master, ci_*]
+    branches: [master, main, ci_*]
     paths-ignore:
       - "**.md"
       - "**.yaml"
   pull_request:
-    branches: [master]
+    branches: [master, main]
     paths-ignore:
       - "**.md"
       - "**.yaml"
